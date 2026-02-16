@@ -3,7 +3,14 @@
 A modern, responsive frontend concept for a blockchain crypto platform where users can buy, sell, and trade multiple crypto coins.
 
 ### What's included
-- Hero section with clear call-to-action buttons
+- Clickable navigation menu with dedicated pages:
+  - `markets.html`
+  - `features.html`
+  - `trading.html`
+  - `security.html`
+- Clickable onboarding actions:
+  - "Get Started" button links to `register.html`
+  - "Register" button links to `register.html`
 - Demo live-market table for popular coins
 - Professional feature cards (security, charting, portfolio, order types)
 - Suggestions panel for making the product look industry-standard
